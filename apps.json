@@ -19,16 +19,17 @@
     "id": "vinny_sports_01",
     "name": "VINNY SPORTS",
     "packageName": "com.example.vinnysports",
-    "version": "1.0",
-    "versionCode": 1,
-    "fileSize": "9.7 MB",
-    "sizeBytes": 10195176,
+    "version": "1.1",
+    "versionCode": 2,
+    "fileSize": "9.9 MB",
+    "sizeBytes": 10396816,
     "downloadUrl": "https://github.com/vinjohn68/appvault-web/releases/download/v1.0.0/vinny_sports.apk",
-    "sha256": "ed86be0f8a14fc59e35bd5f966cd0bd85008cb2e97b030fee96cdff756b71ea3",
+    "sha256": "7967a3a240c96465d67f4ca967d31d9e460311df4cc5eeb1a18f0e75fc5d4d4d",
     "description": "Live sports scores, streams, and match updates on Vinny Sports.",
     "category": "Utilities",
     "rating": "4.9 ★",
-    "downloadsCount": "15K+"
+    "downloadsCount": "15K+",
+    "changelog": "Added in-app update support (catalog check, download, SHA-256 verify, install)."
   },
   {
     "id": "offline_player_01",
