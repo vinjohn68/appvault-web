@@ -34,16 +34,17 @@
     "id": "offline_player_01",
     "name": "OFFLINE PLAYER",
     "packageName": "com.example.offlineplayer",
-    "version": "1.0",
-    "versionCode": 1,
-    "fileSize": "21.9 MB",
-    "sizeBytes": 22978480,
+    "version": "1.1",
+    "versionCode": 2,
+    "fileSize": "20.6 MB",
+    "sizeBytes": 21550216,
     "downloadUrl": "https://github.com/vinjohn68/appvault-web/releases/download/v1.0.0/offline_player.apk",
-    "sha256": "0f3cf9632cc76e21c641acfeb778545db23ace1b8abad63d9163f709cc659b5f",
+    "sha256": "4f3fe1efac67657b7de5614a9f21064a6a9cf5c4a7cb7c4bcfcb5bda2650dd06",
     "description": "High-performance offline media player for playing local videos and music without internet.",
     "category": "Media",
     "rating": "4.9 ★",
-    "downloadsCount": "20K+"
+    "downloadsCount": "20K+",
+    "changelog": "Smoother playback, cleaner black/white design, real thumbnails, playback speed, +/-10s seek, duration info, rotation fix, background pause fix, and in-app update support."
   },
   {
     "id": "vinny_vlc_01",
