@@ -51,15 +51,16 @@
     "id": "vinny_vlc_01",
     "name": "VINNY VLC",
     "packageName": "com.example.vinnyvlc",
-    "version": "1.0",
-    "versionCode": 1,
-    "fileSize": "207.5 MB",
-    "sizeBytes": 217564196,
+    "version": "1.1",
+    "versionCode": 2,
+    "fileSize": "99.6 MB",
+    "sizeBytes": 104438825,
     "downloadUrl": "https://github.com/vinjohn68/appvault-web/releases/download/v1.0.0/vinny_vlc.apk",
-    "sha256": "7676d910a4bdb14c801a5f93660161d93711c008a9157ab75e927b77de8482a6",
+    "sha256": "3527eb3829330b6e2ce9c21a43f34f740b0e20a232186eefeb0d25c2739a01ae",
     "description": "Customized VLC media player with enhanced playback controls and media streaming.",
     "category": "Media",
     "rating": "5.0 ★",
-    "downloadsCount": "10K+"
+    "downloadsCount": "10K+",
+    "changelog": "Rebuilt VINNY VLC (movies-only, dark UI, latest-first, pull-to-refresh, folder/count fixes) with in-app update support."
   }
 ]
